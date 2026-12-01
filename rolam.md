@@ -1,2 +1,0 @@
-Vegh Etele 
-Lol
